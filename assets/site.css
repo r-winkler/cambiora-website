@@ -353,3 +353,10 @@ html:lang(hi) h2.display,html:lang(hi) .pro-text h2,html:lang(hi) .privacy-card 
 .og p{margin:0;font-size:28px;line-height:1.4;color:var(--muted)}
 .og .hero-visual{flex:0 0 470px;align-self:flex-start;padding-top:70px}
 .og .hero-visual::before{top:290px;width:520px;max-width:none}
+/* Entry page at /: the redirect picks the language; without JavaScript the visitor picks it from this list. */
+.entry{padding-top:32px;padding-bottom:96px}
+.entry h1{margin:0 0 8px}
+.entry-langs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:4px;margin:24px 0 0;padding:0;list-style:none}
+.entry-langs a{display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:12px;color:var(--ink)}
+.entry-langs a:hover{background:var(--tint)}
+@media (max-width:480px){.entry-langs{grid-template-columns:1fr 1fr}}
