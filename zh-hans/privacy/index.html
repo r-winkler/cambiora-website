@@ -84,7 +84,7 @@
 </section>
 <section><h2>加载汇率</h2>
 <p>为了加载最新汇率，应用会直接向公开的汇率服务发出请求：</p>
-<ul><li>Frankfurter（<span class="host">api.frankfurter.dev</span>）：欧洲中央银行的参考汇率和汇率走势；</li><li>通过 jsDelivr（<span class="host">cdn.jsdelivr.net</span>）或 Cloudflare Pages（<span class="host">currency-api.pages.dev</span>）访问的 currency-api：其他货币和贵金属；</li><li>Coinbase（<span class="host">api.coinbase.com</span>）：加密货币。</li></ul>
+<ul><li>Frankfurter（<span class="host">api.frankfurter.dev</span>）：各国央行的参考汇率和汇率走势；</li><li>通过 jsDelivr（<span class="host">cdn.jsdelivr.net</span>）或 Cloudflare Pages（<span class="host">currency-api.pages.dev</span>）访问的 currency-api：贵金属；</li><li>Coinbase（api.coinbase.com 和 api.exchange.coinbase.com）：加密货币及其价格走势。</li></ul>
 <p>这些请求不包含任何关于你、你的选择或你的金额的信息。与所有互联网请求一样，服务提供方在技术上会获得你的 IP 地址、时间以及设备类型或应用版本的信息。各服务提供方依据其自身的隐私政策对此处理负责。我们不会收到这些数据。</p>
 <p>只要放置了小组件或有已启用的汇率提醒，主屏幕小组件也会在后台通过这些服务更新汇率，大约每小时一次。</p>
 </section>

@@ -84,7 +84,7 @@
 </section>
 <section><h2>載入匯率</h2>
 <p>為了載入最新匯率，App 會直接向公開的匯率服務發出請求：</p>
-<ul><li>Frankfurter（<span class="host">api.frankfurter.dev</span>）：歐洲中央銀行的參考匯率和匯率走勢；</li><li>透過 jsDelivr（<span class="host">cdn.jsdelivr.net</span>）或 Cloudflare Pages（<span class="host">currency-api.pages.dev</span>）存取的 currency-api：其他貨幣和貴金屬；</li><li>Coinbase（<span class="host">api.coinbase.com</span>）：加密貨幣。</li></ul>
+<ul><li>Frankfurter（<span class="host">api.frankfurter.dev</span>）：各國央行的參考匯率和匯率走勢；</li><li>透過 jsDelivr（<span class="host">cdn.jsdelivr.net</span>）或 Cloudflare Pages（<span class="host">currency-api.pages.dev</span>）存取的 currency-api：貴金屬；</li><li>Coinbase（api.coinbase.com 和 api.exchange.coinbase.com）：加密貨幣及其價格走勢。</li></ul>
 <p>這些請求不包含任何關於你、你的選擇或你的金額的資訊。如同所有網路請求，服務提供者在技術上會取得你的 IP 位址、時間以及裝置類型或 App 版本的資訊。各服務提供者依其自身的隱私權政策對此處理負責。我們不會收到這些資料。</p>
 <p>只要放置了小工具或有啟用中的匯率提醒，主畫面小工具也會在背景透過這些服務更新匯率，大約每小時一次。</p>
 </section>

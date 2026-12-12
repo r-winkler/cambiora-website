@@ -84,7 +84,7 @@
 </section>
 <section><h2>為替レートの取得</h2>
 <p>最新のレートを読み込むため、アプリは公開されているレート提供サービスに直接アクセスします。</p>
-<ul><li>Frankfurter（<span class="host">api.frankfurter.dev</span>）：欧州中央銀行の参考レートとレートの推移</li><li>jsDelivr（<span class="host">cdn.jsdelivr.net</span>）またはCloudflare Pages（<span class="host">currency-api.pages.dev</span>）経由のcurrency-api：その他の通貨と貴金属</li><li>Coinbase（<span class="host">api.coinbase.com</span>）：暗号資産</li></ul>
+<ul><li>Frankfurter（<span class="host">api.frankfurter.dev</span>）：各国中央銀行の参考レートとレートの推移</li><li>jsDelivr（<span class="host">cdn.jsdelivr.net</span>）またはCloudflare Pages（<span class="host">currency-api.pages.dev</span>）経由のcurrency-api：貴金属</li><li>Coinbase（api.coinbase.com、api.exchange.coinbase.com）：暗号資産とその価格の推移</li></ul>
 <p>これらのリクエストには、あなた自身、選択した通貨、金額に関する情報は含まれません。インターネット上のすべてのアクセスと同様に、提供元は技術上、あなたのIPアドレス、日時、端末の種類やアプリのバージョンに関する情報を受け取ります。この処理については、各提供元が自社のプライバシーポリシーに基づいて責任を負います。私たちがこれらのデータを受け取ることはありません。</p>
 <p>ホーム画面ウィジェットも、ウィジェットが配置されているか、レートアラートが有効な間は、バックグラウンドで約1時間ごとにこれらのサービスからレートを更新します。</p>
 </section>
